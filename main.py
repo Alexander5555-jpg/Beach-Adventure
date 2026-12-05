@@ -22,7 +22,7 @@
     You should have received a copy of the GNU General Public License
     along with this program.  If not, see <https://www.gnu.org/licenses/>.
 """
-# This is the old version of the program i wrote in Python, it will never be finished
+# This is the old version of the program written in Python, it will never be finished
 
 def say(text):
     """Show a line of story, wait for enter, then add a blank line."""
