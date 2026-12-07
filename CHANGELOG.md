@@ -2,6 +2,13 @@
 
 All notable changes to Beach-Adventure are documented here.
 
+
+
+## [0.2.1] - 2026-12-07
+- The name of the game has been changed from Beach-Adventure to island-game
+
+
+	
 ## [0.2.0] - 2026-12-05
 
 ### Changed

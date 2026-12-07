@@ -1,4 +1,4 @@
-# Beach-Adventure
+# island-game
 
 A CLI adventure game where the player wakes up on a beach
 with no memory of what happened or how they got there.
@@ -10,7 +10,7 @@ The Rust version is under development and is not yet playable.
 
 ## Project history
 
-Beach-Adventure originally started as a Python project.
+Island-game originally started as a Python project.
 The original Python implementation is preserved in the
 [`legacy` branch](../../tree/legacy).
 
