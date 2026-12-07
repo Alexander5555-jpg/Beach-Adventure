@@ -1,4 +1,4 @@
-# island-game
+# Island Game
 
 A CLI adventure game where the player wakes up on a beach
 with no memory of what happened or how they got there.
