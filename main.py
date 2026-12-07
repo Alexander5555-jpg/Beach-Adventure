@@ -4,7 +4,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 
 """
-    Beach-Adventure: A CLI game where the player wakes up on a beach
+    island-game: A CLI game where the player wakes up on a beach
     with no memory of what happened or how they got here.
 
     Copyright (C) 2026 Alexander Bartek <dev.alexander3892@proton.me>
