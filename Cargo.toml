@@ -1,16 +1,16 @@
 [package]
-name = "Beach-Adventure"
+name = "island-game"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.85"
 
-description = "A CLI adventure game where the player wakes up on a beach with no memory of what happened or how they got there."
+description = "CLI adventure game where the player wakes up on a beach with no memory of what happened or how they got there."
 
 license = "GPL-3.0-or-later"
 repository = "https://github.com/Alexander5555-jpg/Beach-Adventure"
 readme = "README.md"
 
-keywords = ["game", "adventure", "cli"]
+keywords = ["game", "island", "cli"]
 categories = ["games"]
 
 [dependencies]

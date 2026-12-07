@@ -1,6 +1,6 @@
 # Island Game
 
-A CLI adventure game where the player wakes up on a beach
+#### CLI adventure game where the player wakes up on a beach
 with no memory of what happened or how they got there.
 
 ## Status
@@ -10,7 +10,7 @@ The Rust version is under development and is not yet playable.
 
 ## Project history
 
-Island-game originally started as a Python project.
+Island Game originally started as a Python project.
 The original Python implementation is preserved in the
 [`legacy` branch](../../tree/legacy).
 
