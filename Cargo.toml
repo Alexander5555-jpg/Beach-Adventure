@@ -1,13 +1,14 @@
 [package]
 name = "island-game"
-version = "0.2.0"
+version = "0.2.2"
 edition = "2024"
+authors = ["Alexander Bartek <dev.alexander3892@proton.me>"]
 rust-version = "1.85"
 
 description = "CLI adventure game where the player wakes up on a beach with no memory of what happened or how they got there."
 
 license = "GPL-3.0-or-later"
-repository = "https://github.com/Alexander5555-jpg/Beach-Adventure"
+repository = "https://github.com/Alexander5555-jpg/island-game.git"
 readme = "README.md"
 
 keywords = ["game", "island", "cli"]

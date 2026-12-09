@@ -4,6 +4,11 @@ All notable changes to Beach-Adventure are documented here.
 
 
 
+## [0.2.2] - 2026-12-09
+-The game asks the player to input their name
+
+
+	
 ## [0.2.1] - 2026-12-07
 - The name of the game has been changed from Beach Adventure to Island Game
 

@@ -21,6 +21,16 @@
     along with this program.  If not, see <https://www.gnu.org/licenses/>.
 */
 
+use std::io;
+
 fn main() {
-    println!("test");
+    println!("What is your name?");
+
+    let mut player_name = String::new();
+
+    io::stdin()
+        .read_line(&mut player_name)
+        .expect("Failed to read line");
+
+    println!("Hello, {player_name}");
 }
